@@ -1,0 +1,140 @@
+/* ===== Default page styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== General body styling ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f7f8fa;
+}
+
+/* ===== Header Section ===== */
+header {
+  background-color: #004aad;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* ===== Navigation Menu ===== */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+  border-bottom: 2px solid #ffcc00;
+}
+
+/* ===== Main Section ===== */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+article {
+  background: #fff;
+  margin-bottom: 30px;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+article h2 {
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+article p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ===== Layout with Aside ===== */
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+/* Main content section (articles) */
+.content {
+  flex: 3;
+}
+
+/* Aside section */
+aside {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+aside h3 {
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+aside ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+aside ul li {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+/* ===== Footer Section ===== */
+footer {
+  text-align: center;
+  background-color: #004aad;
+  color: #fff;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  margin-top: 30px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  article {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,241 @@
+/* ===== Default page styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== General body styling ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f7f8fa;
+}
+
+/* ===== Header Section with Background Image ===== */
+header {
+  position: relative;
+  color: #fff;
+  padding: 60px 0 30px 0;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+
+  /* 🎨 Added background image */
+  background-image: url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+/* ===== Overlay for better text contrast ===== */
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 74, 173, 0.65); /* dark blue transparent overlay */
+  z-index: 0;
+}
+
+/* Bring header text and nav above overlay */
+header h1,
+header nav {
+  position: relative;
+  z-index: 1;
+}
+
+header h1 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* ===== Navigation Menu ===== */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffcc00;
+  border-bottom: 2px solid #ffcc00;
+}
+
+/* ===== Main Section (Flexbox) ===== */
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+/* ===== Content (Left Section) ===== */
+.content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== Article Cards ===== */
+article {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.article-img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.article-img:hover {
+  transform: scale(1.05);
+}
+
+article h2 {
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+article p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ===== Grid Portfolio Section ===== */
+.grid-gallery {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.grid-gallery h2 {
+  color: #004aad;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.grid-item {
+  background: #f0f3fa;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-item img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.grid-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Aside Section ===== */
+aside {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+aside h3 {
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+aside ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+aside ul li {
+  margin-bottom: 8px;
+}
+
+aside ul li a {
+  text-decoration: none;
+  color: #004aad;
+  transition: color 0.3s ease;
+}
+
+aside ul li a:hover {
+  color: #ffcc00;
+}
+
+/* ===== Footer Section ===== */
+footer {
+  text-align: center;
+  background-color: #004aad;
+  color: #fff;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  margin-top: 30px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 800px) {
+  main {
+    flex-direction: column;
+  }
+
+  .grid-container {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  article {
+    padding: 20px;
+  }
+
+  .article-img {
+    max-width: 100%;
+  }
+}
